@@ -24,9 +24,11 @@ export function Navbar() {
             <a href="#quem-somos" className="text-sm font-medium hover:text-gold transition-colors">Quem Somos</a>
             <a href="#seguranca" className="text-sm font-medium hover:text-gold transition-colors">Segurança</a>
             <a href="#faq" className="text-sm font-medium hover:text-gold transition-colors">Dúvidas</a>
-            <Button className="bg-deep-blue hover:bg-deep-blue/90 text-white rounded-full px-6">
-              <Phone className="w-4 h-4 mr-2" />
-              Falar com Especialista
+            <Button asChild className="bg-deep-blue hover:bg-deep-blue/90 text-white rounded-full px-6">
+              <a href="https://wa.me/5548991287760" target="_blank" rel="noopener noreferrer">
+                <Phone className="w-4 h-4 mr-2" />
+                Falar com Especialista
+              </a>
             </Button>
           </div>
 
@@ -47,9 +49,11 @@ export function Navbar() {
             <a href="#quem-somos" onClick={() => setIsOpen(false)} className="text-lg font-medium">Quem Somos</a>
             <a href="#seguranca" onClick={() => setIsOpen(false)} className="text-lg font-medium">Segurança</a>
             <a href="#faq" onClick={() => setIsOpen(false)} className="text-lg font-medium">Dúvidas</a>
-            <Button className="bg-deep-blue text-white w-full">
-              <Phone className="w-4 h-4 mr-2" />
-              Falar com Especialista
+            <Button asChild className="bg-deep-blue text-white w-full">
+              <a href="https://wa.me/5548991287760" target="_blank" rel="noopener noreferrer">
+                <Phone className="w-4 h-4 mr-2" />
+                Falar com Especialista
+              </a>
             </Button>
           </div>
         </div>

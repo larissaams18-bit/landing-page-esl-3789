@@ -32,15 +32,15 @@ export function FAQ() {
   const faqs = [
     {
       question: "Como posso ter certeza de que os produtos são originais?",
-      answer: "Todos os nossos produtos são adquiridos diretamente dos fabricantes oficiais ou distribuidores autorizados. Cada item acompanha nota fiscal, selo de autenticidade e garantia de fábrica. Além disso, somos Mercado Líder Gold, uma certificação de confiança máxima."
+      answer: "Todos os nossos produtos são adquiridos diretamente dos fabricantes oficiais ou distribuidores autorizados. Cada item acompanha nota fiscal, selo de autenticidade e garantia de fábrica. Além disso, somos Mercado Líder Platinum, uma certificação de confiança máxima."
     },
     {
       question: "Como funciona a garantia dos produtos?",
-      answer: "A garantia é oficial da marca. Caso ocorra qualquer defeito de fabricação, nossa equipe técnica auxilia em todo o processo de acionamento junto ao fabricante. Por termos loja física e anos de mercado, garantimos um processo ágil e sem burocracias desnecessárias."
+      answer: "A garantia é oficial da marca. Caso ocorra qualquer defeito de fabricação, nossa equipe técnica auxilia em todo o processo de acionamento junto ao fabricante. Como somos destaque nacional em atendimento e qualidade em equipamentos esportivos, garantimos um processo ágil e sem burocracias desnecessárias."
     },
     {
       question: "Vocês oferecem suporte para escolha do equipamento?",
-      answer: "Sim! Nossa equipe conta com Educadores Físicos, Fisioterapeutas e Professores de Beach Tennis. Você pode entrar em contato via WhatsApp para uma consultoria gratuita, onde analisaremos seu nível de jogo e biomecânica para indicar a melhor raquete."
+      answer: "Sim! Nossa equipe é formada por quem realmente joga e vive o esporte: Educadores Físicos, Fisioterapeutas e Atletas de Beach Tennis, Padel, Tênis e Pickleball. Você pode entrar em contato via WhatsApp para uma consultoria técnica gratuita, baseada na prática real."
     },
     {
       question: "Onde fica a loja física da Esporteland?",

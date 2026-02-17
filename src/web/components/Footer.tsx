@@ -15,14 +15,18 @@ export function Footer() {
                    Fale com um de nossos especialistas e receba uma consultoria técnica personalizada. Atendimento humano, técnico e focado no seu resultado.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                   <Button size="lg" className="bg-[#25D366] hover:bg-[#128C7E] text-white h-16 px-8 rounded-full text-lg font-bold shadow-lg shadow-green-500/20 group">
-                      <MessageCircle className="w-6 h-6 mr-2" />
-                      Chamar no WhatsApp
-                      <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+                   <Button asChild size="lg" className="bg-[#25D366] hover:bg-[#128C7E] text-white h-16 px-8 rounded-full text-lg font-bold shadow-lg shadow-green-500/20 group">
+                      <a href="https://wa.me/5548991287760" target="_blank" rel="noopener noreferrer">
+                        <MessageCircle className="w-6 h-6 mr-2" />
+                        Chamar no WhatsApp
+                        <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+                      </a>
                    </Button>
-                   <Button variant="outline" size="lg" className="border-deep-blue text-deep-blue h-16 px-8 rounded-full text-lg font-bold hover:bg-deep-blue/5">
-                      <Phone className="w-5 h-5 mr-2" />
-                      (48) 99999-9999
+                   <Button asChild variant="outline" size="lg" className="border-deep-blue text-deep-blue h-16 px-8 rounded-full text-lg font-bold hover:bg-deep-blue/5">
+                      <a href="tel:5548991287760">
+                        <Phone className="w-5 h-5 mr-2" />
+                        (48) 99128-7760
+                      </a>
                    </Button>
                 </div>
              </div>
@@ -32,7 +36,7 @@ export function Footer() {
                    Visite nossa Loja Física
                 </h4>
                 <p className="text-muted-foreground">
-                   Rod. SC-401, Km 4, Florianópolis - SC<br />
+                   Rua Santos Saraiva 469, Loja 17 - Estreito - Florianópolis - Santa Catarina - Brasil<br />
                    Atendimento: Seg à Sex: 09h às 19h | Sáb: 09h às 13h
                 </p>
                 <div className="pt-4 flex items-center gap-4 text-sm font-bold uppercase tracking-widest text-gold">
@@ -93,7 +97,7 @@ export function Footer() {
             <ul className="space-y-4 text-white/60 text-sm">
               <li className="flex items-center gap-3">
                  <Phone className="w-4 h-4 text-gold" />
-                 <span>(48) 99999-9999</span>
+                 <span>(48) 99128-7760</span>
               </li>
               <li className="flex items-center gap-3">
                  <Mail className="w-4 h-4 text-gold" />
@@ -101,7 +105,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-3">
                  <MapPin className="w-4 h-4 text-gold shrink-0 mt-1" />
-                 <span>Rod. SC-401, Km 4, Florianópolis/SC</span>
+                 <span>Rua Santos Saraiva 469, Loja 17 - Estreito - Florianópolis/SC</span>
               </li>
             </ul>
           </div>

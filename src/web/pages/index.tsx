@@ -35,29 +35,33 @@ export default function Index() {
 
                 {/* Subtitle */}
                 <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-                  Cansado de atendimento genérico e medo de falsificações? Na <span className="text-deep-blue font-semibold">Esporteland</span>, você conta com curadoria técnica e a segurança de uma loja física líder no mercado.
+                  Cansado de atendimento genérico? Na <span className="text-deep-blue font-semibold">Esporteland</span>, você conta com quem <span className="text-deep-blue italic font-bold">vive o jogo</span>. Curadoria técnica de atletas para atletas e a segurança absoluta do destaque nacional em equipamentos esportivos.
                 </p>
 
                 {/* CTA Buttons */}
                 <div className="flex flex-col sm:flex-row items-center gap-4">
-                  <Button size="lg" className="bg-deep-blue hover:bg-deep-blue/95 text-white h-14 px-8 text-lg rounded-full w-full sm:w-auto shadow-xl shadow-deep-blue/20 group">
-                    Explorar Coleção Premium
-                    <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+                  <Button asChild size="lg" className="bg-deep-blue hover:bg-deep-blue/95 text-white h-14 px-8 text-lg rounded-full w-full sm:w-auto shadow-xl shadow-deep-blue/20 group">
+                    <a href="https://www.esporteland.com.br" target="_blank" rel="noopener noreferrer">
+                      Explorar Loja Oficial
+                      <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+                    </a>
                   </Button>
-                  <Button variant="outline" size="lg" className="border-deep-blue/20 text-deep-blue h-14 px-8 text-lg rounded-full w-full sm:w-auto hover:bg-deep-blue/5">
-                    <Play className="w-5 h-5 mr-2 fill-current" />
-                    Conheça Nossa História
+                  <Button asChild variant="outline" size="lg" className="border-deep-blue/20 text-deep-blue h-14 px-8 text-lg rounded-full w-full sm:w-auto hover:bg-deep-blue/5">
+                    <a href="https://wa.me/5548991287760" target="_blank" rel="noopener noreferrer">
+                      <MessageCircle className="w-5 h-5 mr-2" />
+                      Consultoria WhatsApp
+                    </a>
                   </Button>
                 </div>
 
                 {/* Trust Elements */}
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-6 pt-6 border-t border-border">
                   <div className="flex flex-col gap-1">
-                    <span className="text-2xl font-bold text-deep-blue">10.000+</span>
-                    <span className="text-sm text-muted-foreground uppercase tracking-wider font-semibold">Clientes Satisfeitos</span>
+                    <span className="text-2xl font-bold text-deep-blue">60.000+</span>
+                    <span className="text-sm text-muted-foreground uppercase tracking-wider font-semibold">Vendas Concluídas</span>
                   </div>
                   <div className="flex flex-col gap-1">
-                    <span className="text-2xl font-bold text-deep-blue">Gold</span>
+                    <span className="text-2xl font-bold text-deep-blue italic">Platinum</span>
                     <span className="text-sm text-muted-foreground uppercase tracking-wider font-semibold">Mercado Líder</span>
                   </div>
                   <div className="flex flex-col gap-1 col-span-2 md:col-span-1">
@@ -156,11 +160,11 @@ export default function Index() {
                 </div>
                 {/* Authority Badge */}
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white p-8 rounded-3xl shadow-2xl border border-gold/20 text-center space-y-2 min-w-[200px]">
-                   <span className="text-4xl font-black text-deep-blue block">10k+</span>
+                   <span className="text-4xl font-black text-deep-blue block">60k+</span>
                    <span className="text-sm font-bold text-muted-foreground uppercase tracking-widest">Vendas Concluídas</span>
                    <div className="pt-4 flex justify-center">
                       <div className="bg-gold/10 text-gold px-4 py-1 rounded-full text-xs font-bold border border-gold/20">
-                        MERCADO LÍDER GOLD
+                        MERCADO LÍDER PLATINUM
                       </div>
                    </div>
                 </div>
@@ -169,18 +173,18 @@ export default function Index() {
               <div className="space-y-8 order-1 lg:order-2">
                 <div className="space-y-4">
                   <h2 className="text-gold font-bold tracking-widest uppercase text-sm">Nossa Autoridade</h2>
-                  <h3 className="text-4xl md:text-5xl font-heading font-bold text-deep-blue">Onde a Paixão pelo Esporte encontra o Conhecimento Técnico.</h3>
+                  <h3 className="text-4xl md:text-5xl font-heading font-bold text-deep-blue">Jogamos o que Vendemos. Autoridade Técnica e Prática Real.</h3>
                   <p className="text-lg text-muted-foreground leading-relaxed">
-                    Não somos apenas uma loja de artigos esportivos. Somos uma equipe de entusiastas e profissionais dedicados a garantir que você tenha o equipamento exato para sua biomecânica e nível de jogo.
+                    Na Esporteland, não somos apenas vendedores. Além de vendermos, jogamos todos os esportes — conhecemos na prática cada equipamento que oferecemos. Nossa equipe vivencia o Beach Tennis, Padel, Pickleball e Tênis diariamente, garantindo uma curadoria técnica baseada em experiência real.
                   </p>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   {[
-                    { role: "Equipe Técnica", desc: "Educadores Físicos e Fisioterapeutas à disposição." },
-                    { role: "Curadoria", desc: "Professores de Beach Tennis selecionando o melhor." },
-                    { role: "Loja Física", desc: "Estamos presentes em Florianópolis/SC para você." },
-                    { role: "Experiência", desc: "Anos de mercado liderando com excelência." }
+                    { role: "Karine", desc: "Educação Física, Professora de Beach Tennis." },
+                    { role: "Larissa", desc: "Fisioterapia, jogadora de Padel e Pickleball." },
+                    { role: "Rodolfo", desc: "Professor Pickleball, jogador amador de Padel, Tênis, BT e Pickleball." },
+                    { role: "Excelência", desc: "Destaque nacional em atendimento e qualidade em equipamentos esportivos." }
                   ].map((item, i) => (
                     <div key={i} className="flex gap-4">
                       <div className="mt-1">
@@ -294,7 +298,7 @@ export default function Index() {
                      </div>
                      <h4 className="text-3xl font-heading font-bold">A tranquilidade de ser um cliente Elite.</h4>
                      <ul className="space-y-4">
-                        {['Certificado de autenticidade em cada compra', 'Acompanhamento técnico vitalício', 'Processo de garantia ágil e humanizado', 'Produtos testados e aprovados por profissionais'].map((text, i) => (
+                        {['Certificado de autenticidade em cada compra', 'Acompanhamento técnico de quem joga', 'Processo de garantia ágil e humanizado', 'Produtos testados e aprovados pela nossa equipe de atletas'].map((text, i) => (
                            <li key={i} className="flex items-center gap-3 text-gold">
                               <CheckCircle2 className="w-5 h-5 text-gold" />
                               <span className="text-white">{text}</span>
@@ -397,7 +401,7 @@ export default function Index() {
                 <div className="pt-4">
                    <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm border border-border">
                       <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_Logo.svg" alt="Google" className="w-8" />
-                      <span className="text-sm font-bold text-deep-blue">4.9/5 estrelas nas avaliações</span>
+                      <span className="text-sm font-bold text-deep-blue">5.0/5 estrelas nas avaliações</span>
                    </div>
                 </div>
              </div>
