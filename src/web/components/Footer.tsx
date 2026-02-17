@@ -1,4 +1,4 @@
-import { ShieldCheck, Instagram, Facebook, Phone, MapPin, Mail, ArrowRight, MessageCircle } from "lucide-react";
+import { ShieldCheck, Instagram, Facebook, Phone, MapPin, Mail, ArrowRight, MessageCircle, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Footer() {
@@ -35,11 +35,19 @@ export function Footer() {
                    <MapPin className="w-5 h-5 text-gold" />
                    Visite nossa Loja Física
                 </h4>
-                <p className="text-muted-foreground">
-                   Rua Santos Saraiva 469, Loja 17 - Estreito - Florianópolis - Santa Catarina - Brasil<br />
-                   Atendimento: Seg-Sex: 09h-12h | 13:30h-17:30h
-                </p>
-                <div className="pt-4 flex items-center gap-4 text-sm font-bold uppercase tracking-widest text-gold">
+                <div className="space-y-4">
+                  <p className="text-muted-foreground text-sm">
+                     Rua Santos Saraiva 469, Loja 17 - Estreito - Florianópolis - Santa Catarina - Brasil
+                  </p>
+                  <div className="flex items-center gap-3 bg-white p-3 rounded-xl border border-deep-blue/5">
+                     <Clock className="w-5 h-5 text-gold shrink-0" />
+                     <div>
+                        <p className="text-[10px] uppercase tracking-wider font-bold text-muted-foreground">Horário de Atendimento</p>
+                        <p className="text-sm font-bold text-deep-blue">Seg-Sex: 09h-12h | 13:30h-17:30h</p>
+                     </div>
+                  </div>
+                </div>
+                <div className="pt-4 flex items-center gap-4 text-[10px] font-bold uppercase tracking-[0.2em] text-gold">
                    <span>Confiança Absoluta</span>
                    <div className="w-1 h-1 bg-gold rounded-full" />
                    <span>Qualidade Elite</span>
@@ -60,7 +68,7 @@ export function Footer() {
               </span>
             </div>
             <p className="text-white/60 text-sm leading-relaxed">
-              Sua curadoria técnica especializada em esportes de raquete. Onde a ciência e a performance se encontram em Florianópolis.
+              Referência nacional em produtos premium de esportes de raquete. Onde a ciência e a performance se encontram em Florianópolis.
             </p>
             <div className="flex gap-4">
                <a href="#" className="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-gold/20 transition-colors">

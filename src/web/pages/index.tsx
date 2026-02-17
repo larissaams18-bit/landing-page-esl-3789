@@ -1,4 +1,4 @@
-import { ShieldCheck, Award, Zap, MapPin, CheckCircle2, ArrowRight, Play, ShoppingBag, Star, X, ChevronDown, MessageCircle } from "lucide-react";
+import { ShieldCheck, Award, Zap, MapPin, CheckCircle2, ArrowRight, Play, ShoppingBag, Star, X, ChevronDown, MessageCircle, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/Navbar";
 import { FAQ } from "@/components/FAQ";
@@ -23,9 +23,12 @@ export default function Index() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div className="space-y-8 max-w-2xl animate-in fade-in slide-in-from-left duration-1000 ease-out">
                 {/* Badge */}
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-deep-blue/5 border border-deep-blue/10 text-deep-blue font-medium text-sm">
-                  <ShieldCheck className="w-4 h-4 text-gold" />
-                  <span>100% Original com Nota Fiscal</span>
+                <div className="flex flex-col gap-4">
+                  <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-deep-blue/5 border border-deep-blue/10 text-deep-blue font-medium text-sm w-fit">
+                    <ShieldCheck className="w-4 h-4 text-gold" />
+                    <span>100% Original com Nota Fiscal</span>
+                  </div>
+                  <p className="text-gold font-bold tracking-[0.2em] uppercase text-xs">Referência nacional em produtos premium de esportes de raquete</p>
                 </div>
 
                 {/* Title */}
@@ -172,11 +175,18 @@ export default function Index() {
 
               <div className="space-y-8 order-1 lg:order-2">
                 <div className="space-y-4">
-                  <h2 className="text-gold font-bold tracking-widest uppercase text-sm">Nossa Autoridade</h2>
+                  <div className="space-y-1">
+                    <h2 className="text-gold font-bold tracking-widest uppercase text-sm">Nossa Autoridade</h2>
+                    <p className="text-deep-blue/60 font-semibold text-xs uppercase tracking-wider">Referência nacional em produtos premium de esportes de raquete</p>
+                  </div>
                   <h3 className="text-4xl md:text-5xl font-heading font-bold text-deep-blue">Jogamos o que Vendemos. Autoridade Técnica e Prática Real.</h3>
                   <p className="text-lg text-muted-foreground leading-relaxed">
                     Na Esporteland, não somos apenas vendedores. Além de vendermos, jogamos todos os esportes — conhecemos na prática cada equipamento que oferecemos. Nossa equipe vivencia o Beach Tennis, Padel, Pickleball e Tênis diariamente, garantindo uma curadoria técnica baseada em experiência real.
                   </p>
+                  <div className="flex items-center gap-2 py-2 px-4 rounded-xl bg-deep-blue/5 border border-deep-blue/10 w-fit">
+                    <Clock className="w-4 h-4 text-gold" />
+                    <span className="text-sm font-bold text-deep-blue">Seg-Sex: 09h-12h | 13:30h-17:30h</span>
+                  </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
