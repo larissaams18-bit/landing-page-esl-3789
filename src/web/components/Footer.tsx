@@ -6,48 +6,48 @@ export function Footer() {
     <footer className="bg-deep-blue text-white pt-24 pb-12">
       <div className="container mx-auto px-4 md:px-6">
         {/* CTA Section within Footer area but visually distinct */}
-        <div className="relative bg-white rounded-[3rem] p-8 md:p-16 mb-24 overflow-hidden group">
+        <div className="relative bg-white rounded-[2rem] md:rounded-[3rem] p-6 md:p-16 mb-16 md:mb-24 overflow-hidden group">
           <div className="absolute top-0 right-0 w-64 h-64 bg-gold/5 rounded-full blur-3xl -z-0" />
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center text-deep-blue">
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-12 items-center text-deep-blue">
              <div className="space-y-6">
-                <h3 className="text-4xl md:text-5xl font-heading font-bold">Pronto para <span className="text-gold italic">Evoluir</span> seu jogo?</h3>
-                <p className="text-lg text-muted-foreground leading-relaxed">
+                <h3 className="text-3xl md:text-5xl font-heading font-bold leading-tight">Pronto para <span className="text-gold italic">Evoluir</span> seu jogo?</h3>
+                <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
                    Fale com um de nossos especialistas e receba uma consultoria técnica personalizada. Atendimento humano, técnico e focado no seu resultado.
                 </p>
-                <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                   <Button asChild size="lg" className="bg-[#25D366] hover:bg-[#128C7E] text-white h-16 px-8 rounded-full text-lg font-bold shadow-lg shadow-green-500/20 group">
+                <div className="flex flex-col sm:flex-row gap-4 pt-2 md:pt-4">
+                   <Button asChild size="lg" className="bg-[#25D366] hover:bg-[#128C7E] text-white h-14 md:h-16 px-8 rounded-full text-lg font-bold shadow-lg shadow-green-500/20 group w-full sm:w-auto">
                       <a href="https://wa.me/5548991287760" target="_blank" rel="noopener noreferrer">
-                        <MessageCircle className="w-6 h-6 mr-2" />
-                        Chamar no WhatsApp
+                        <MessageCircle className="w-5 h-5 md:w-6 md:h-6 mr-2" />
+                        WhatsApp
                         <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
                       </a>
                    </Button>
-                   <Button asChild variant="outline" size="lg" className="border-deep-blue text-deep-blue h-16 px-8 rounded-full text-lg font-bold hover:bg-deep-blue/5">
+                   <Button asChild variant="outline" size="lg" className="border-deep-blue text-deep-blue h-14 md:h-16 px-8 rounded-full text-lg font-bold hover:bg-deep-blue/5 w-full sm:w-auto">
                       <a href="tel:5548991287760">
-                        <Phone className="w-5 h-5 mr-2" />
+                        <Phone className="w-4 h-4 md:w-5 md:h-5 mr-2" />
                         (48) 99128-7760
                       </a>
                    </Button>
                 </div>
              </div>
-             <div className="bg-deep-blue/5 p-8 rounded-[2rem] border border-deep-blue/10 space-y-6">
-                <h4 className="text-xl font-bold flex items-center gap-2">
+             <div className="bg-deep-blue/5 p-6 md:p-8 rounded-[1.5rem] md:rounded-[2rem] border border-deep-blue/10 space-y-6">
+                <h4 className="text-lg md:text-xl font-bold flex items-center gap-2">
                    <MapPin className="w-5 h-5 text-gold" />
                    Visite nossa Loja Física
                 </h4>
                 <div className="space-y-4">
-                  <p className="text-muted-foreground text-sm">
+                  <p className="text-muted-foreground text-sm leading-relaxed">
                      Rua Santos Saraiva 469, Loja 17 - Estreito - Florianópolis - Santa Catarina - Brasil
                   </p>
-                  <div className="flex items-center gap-3 bg-white p-3 rounded-xl border border-deep-blue/5">
+                  <div className="flex items-center gap-3 bg-white p-4 rounded-xl border border-deep-blue/5 shadow-sm">
                      <Clock className="w-5 h-5 text-gold shrink-0" />
                      <div>
                         <p className="text-[10px] uppercase tracking-wider font-bold text-muted-foreground">Horário de Atendimento</p>
-                        <p className="text-sm font-bold text-deep-blue">Seg-Sex: 09h-12h | 13:30h-17:30h</p>
+                        <p className="text-xs md:text-sm font-bold text-deep-blue">Seg-Sex: 09h-12h | 13:30h-17:30h</p>
                      </div>
                   </div>
                 </div>
-                <div className="pt-4 flex items-center gap-4 text-[10px] font-bold uppercase tracking-[0.2em] text-gold">
+                <div className="pt-2 md:pt-4 flex items-center gap-3 text-[9px] md:text-[10px] font-bold uppercase tracking-[0.15em] md:tracking-[0.2em] text-gold">
                    <span>Confiança Absoluta</span>
                    <div className="w-1 h-1 bg-gold rounded-full" />
                    <span>Qualidade Elite</span>

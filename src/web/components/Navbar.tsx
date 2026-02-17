@@ -60,18 +60,20 @@ export function Navbar() {
         {/* Mobile Nav */}
         {isOpen && (
           <div className="md:hidden bg-background border-b border-border animate-in slide-in-from-top duration-300">
-            <div className="flex flex-col p-4 gap-4">
-              <div className="bg-gold/10 p-3 rounded-lg mb-2">
+            <div className="flex flex-col p-6 gap-6">
+              <div className="bg-gold/10 p-4 rounded-2xl mb-2">
                 <p className="text-[10px] font-bold text-gold uppercase tracking-widest mb-1">Horário de Atendimento</p>
-                <p className="text-xs font-bold text-deep-blue">Seg-Sex: 09h-12h | 13:30h-17:30h</p>
+                <p className="text-sm font-bold text-deep-blue">Seg-Sex: 09h-12h | 13:30h-17:30h</p>
               </div>
-              <a href="#home" onClick={() => setIsOpen(false)} className="text-lg font-medium">Início</a>
-              <a href="#quem-somos" onClick={() => setIsOpen(false)} className="text-lg font-medium">Quem Somos</a>
-              <a href="#seguranca" onClick={() => setIsOpen(false)} className="text-lg font-medium">Segurança</a>
-              <a href="#faq" onClick={() => setIsOpen(false)} className="text-lg font-medium">Dúvidas</a>
-              <Button asChild className="bg-deep-blue text-white w-full">
+              <div className="flex flex-col gap-4">
+                <a href="#home" onClick={() => setIsOpen(false)} className="text-xl font-bold text-deep-blue hover:text-gold transition-colors">Início</a>
+                <a href="#quem-somos" onClick={() => setIsOpen(false)} className="text-xl font-bold text-deep-blue hover:text-gold transition-colors">Quem Somos</a>
+                <a href="#seguranca" onClick={() => setIsOpen(false)} className="text-xl font-bold text-deep-blue hover:text-gold transition-colors">Segurança</a>
+                <a href="#faq" onClick={() => setIsOpen(false)} className="text-xl font-bold text-deep-blue hover:text-gold transition-colors">Dúvidas</a>
+              </div>
+              <Button asChild size="lg" className="bg-deep-blue text-white w-full h-14 rounded-full text-lg shadow-lg shadow-deep-blue/20">
                 <a href="https://wa.me/5548991287760" target="_blank" rel="noopener noreferrer">
-                  <Phone className="w-4 h-4 mr-2" />
+                  <Phone className="w-5 h-5 mr-2" />
                   Falar com Especialista
                 </a>
               </Button>

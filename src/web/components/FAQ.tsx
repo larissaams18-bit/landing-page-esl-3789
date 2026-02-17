@@ -53,14 +53,14 @@ export function FAQ() {
   ];
 
   return (
-    <section id="faq" className="py-24 bg-deep-blue/5">
+    <section id="faq" className="py-16 md:py-24 bg-deep-blue/5">
       <div className="container mx-auto px-4 md:px-6">
         <div className="max-w-3xl mx-auto">
-          <div className="text-center mb-16 space-y-4">
-            <h2 className="text-gold font-bold tracking-widest uppercase text-sm">Dúvidas Frequentes</h2>
-            <h3 className="text-4xl font-heading font-bold text-deep-blue">Transparência em cada detalhe.</h3>
+          <div className="text-center mb-12 md:mb-16 space-y-4">
+            <h2 className="text-gold font-bold tracking-widest uppercase text-xs md:text-sm">Dúvidas Frequentes</h2>
+            <h3 className="text-3xl md:text-4xl font-heading font-bold text-deep-blue leading-tight">Transparência em cada detalhe.</h3>
           </div>
-          <div className="bg-white rounded-[2.5rem] p-8 md:p-12 shadow-xl shadow-deep-blue/5 border border-border">
+          <div className="bg-white rounded-[2rem] md:rounded-[2.5rem] p-6 md:p-12 shadow-xl shadow-deep-blue/5 border border-border">
             {faqs.map((faq, i) => (
               <FAQItem key={i} question={faq.question} answer={faq.answer} />
             ))}
