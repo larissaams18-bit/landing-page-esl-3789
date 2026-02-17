@@ -37,7 +37,7 @@ export function Footer() {
                 </h4>
                 <p className="text-muted-foreground">
                    Rua Santos Saraiva 469, Loja 17 - Estreito - Florianópolis - Santa Catarina - Brasil<br />
-                   Atendimento: Seg à Sex: 09h às 19h | Sáb: 09h às 13h
+                   Atendimento: Seg-Sex: 09h-12h | 13:30h-17:30h
                 </p>
                 <div className="pt-4 flex items-center gap-4 text-sm font-bold uppercase tracking-widest text-gold">
                    <span>Confiança Absoluta</span>
